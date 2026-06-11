@@ -305,18 +305,20 @@ class MyPipeline:
 
 ---
 
-## Résumé Talking Points
+## Sample Output
 
-This project demonstrates:
+### Research Pipeline
+> Topic: "What is the Reflexion paper about?"
 
-- **Multi-agent role delegation** — 4 specialist agents (Researcher, Coder, Reviewer, Critic) with distinct goals, tools, and backstories
-- **Tool use** — Web search (DuckDuckGo), sandboxed code execution (subprocess), file I/O, all as CrewAI `BaseTool` subclasses  
-- **Memory persistence** — ChromaDB + sentence-transformers for cross-session vector memory with semantic retrieval
-- **Prompt engineering** — Chain-of-thought via structured task descriptions, few-shot via memory injection, structured output parsing via regex (Critique Score + Verbal Feedback)
-- **Reflexion self-improvement** — Iterative self-correction loop where verbal feedback from the Critic is injected back into subsequent attempts
-- **Cross-backend benchmarking** — Latency, token cost, and quality comparison between GPT-4o and Claude on identical tasks
-- **Production patterns** — FastAPI + WebSocket streaming, Pydantic settings, sandboxed code execution, directory traversal prevention
+**Executive Summary**
+Reflexion (Shinn et al., 2023) is a framework that enables LLMs to
+learn from past mistakes through verbal self-reflection rather than
+weight updates...
 
----
-
-*Built with CrewAI · LangChain · ChromaDB · FastAPI*
+**Reflexion Metrics**
+| Metric | Value |
+|--------|-------|
+| Iterations | 2 |
+| Final Score | 0.84 |
+| Elapsed | 47.3s |
+| Passed | True |
